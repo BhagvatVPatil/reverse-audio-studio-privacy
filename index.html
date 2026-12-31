@@ -34,7 +34,7 @@ a{color:var(--link)}a:focus-visible{outline:3px solid currentColor;outline-offse
 <svg viewBox="0 0 1000 90" preserveAspectRatio="none" aria-hidden="true"><path fill="#0a5ce6" d="M0 22C180 -4 330 34 520 34S840 4 1000 14V90H0Z"/><path fill="#077f12" d="M0 66C180 40 330 74 520 72S840 44 1000 56V90H0Z"/></svg>
 </header>
 <main>
-<p>This policy covers the Android app Reverse Audio Studio, made by Maveric Infotech (“we”). Your recordings are processed on your phone, and we do not receive them. The app shows ads from Google AdMob, which collects some data about your device and how you use the app.</p>
+<p>This policy covers the Android app Reverse Audio Studio, made by Maveric Infotech (“we”). Your recordings are processed on your phone, and we do not receive them. The app shows ads from Google AdMob, and uses Google Firebase for crash reports and usage statistics. These services collect some data about your device and how you use the app.</p>
 <section>
 <h2>Your audio</h2>
 <ul>
@@ -51,7 +51,7 @@ a{color:var(--link)}a:focus-visible{outline:3px solid currentColor;outline-offse
 <ul>
 <li><strong>Microphone.</strong> Used only to make a recording that you start. Android asks for your permission before the first recording. Recording pauses when you leave the app.</li>
 <li><strong>Files.</strong> The app opens only the audio and video files that you pick or share to it from another app.</li>
-<li><strong>Internet and network state.</strong> Used to load ads and Google Play’s review window.</li>
+<li><strong>Internet and network state.</strong> Used to load ads, to send crash reports and usage statistics, and for Google Play’s review and update windows.</li>
 <li><strong>Advertising ID.</strong> Used by Google AdMob, as described below.</li>
 </ul>
 </section>
@@ -74,8 +74,15 @@ a{color:var(--link)}a:focus-visible{outline:3px solid currentColor;outline-offse
 </ul>
 </section>
 <section>
+<h2>Crash reports and statistics</h2>
+<p>The app uses two parts of Google Firebase. We do not send them your recordings, videos, clip names, player names or typed words.</p><ul>
+<li><strong>Firebase Crashlytics.</strong> If the app stops working or meets an error, it sends a report so that we can fix it. The report holds the technical trace of the error, the state of the app, your phone’s model and Android version, and a random identifier for this installation.</li>
+<li><strong>Google Analytics for Firebase.</strong> It counts which screens are opened and how often and how long the app is used, together with details such as phone model, language, app version and an approximate location. It uses a random identifier for this installation. We have turned off its use of the advertising ID and of its data for personalized ads. It stays switched off in places where Google’s consent service tells the app that the law requires consent, such as the European Economic Area and the United Kingdom.</li>
+</ul><p>Read <a href="https://firebase.google.com/support/privacy">how Firebase handles data</a>.</p>
+</section>
+<section>
 <h2>Security</h2>
-<p>Audio and library details are kept in storage that Android protects from other apps. The Google Mobile Ads SDK encrypts the data it sends, using TLS. No method of storage or transmission is completely secure.</p>
+<p>Audio and library details are kept in storage that Android protects from other apps. The Google Mobile Ads and Firebase SDKs encrypt the data they send. No method of storage or transmission is completely secure.</p>
 </section>
 <section>
 <h2>Keeping and deleting data</h2>
@@ -84,6 +91,7 @@ a{color:var(--link)}a:focus-visible{outline:3px solid currentColor;outline-offse
 <li><strong>Clips with edits.</strong> An edited clip uses the same audio file as its original. That file is removed when you have deleted the original and all its edits.</li>
 <li><strong>Temporary files.</strong> The app clears them when it starts. You can also clear them in Settings.</li>
 <li><strong>Uninstalling.</strong> This removes everything in the app’s private storage. Files you shared or saved to your Music or Movies folder remain until you delete them.</li>
+<li><strong>Crash reports and statistics.</strong> Google keeps crash reports for 90 days and then starts removing them. Statistics are kept for the period set in Google Analytics. They carry no name or account. Uninstalling the app removes the random identifiers from your phone.</li>
 <li><strong>Advertising data.</strong> Google keeps this data under its own policy. We cannot delete it for you, but you can use the ad choices above and the controls in your Google account.</li>
 </ul>
 </section>
